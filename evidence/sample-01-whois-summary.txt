@@ -1,0 +1,13 @@
+inetnum:        210.208.96.0 - 210.208.127.255
+netname:        TTN-TW
+descr:          Taiwan Telecommunication Network Services Co.,LTD.
+descr:          110 , 8F , No 89 , Sung Jen RD , Taipei
+country:        TW
+country:        TW
+inetnum:        210.208.96.0 - 210.208.127.255
+netname:        TFN-NET
+descr:          TAIWANMOBILE-NET
+descr:          No. 496, Ruiguang Rd., Neihu Dist., Taipei City 114, Taiwan (R.O.C.)
+descr:          Taipei Taiwan
+country:        TW
+country:        TW
